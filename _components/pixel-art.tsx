@@ -16,7 +16,6 @@ export default function PixelArtVideo() {
         loop
         playsInline
         preload="metadata"
-        poster="/images/pixel-art-poster.webp"
         width={700}
         height={400}
         className="absolute h-full w-full object-contain translate-y-5"

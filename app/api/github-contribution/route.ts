@@ -27,8 +27,8 @@ const query = `
 export async function GET() {
   await connection();
 
-  const username = process.env.GITHUB_USERNAME;
-  const token = process.env.GITHUB_TOKEN;
+  const username = process.env.GITHUB_USERNAME?.trim();
+  const token = process.env.GITHUB_TOKEN?.trim();
 
   if (!username || !token) {
     return NextResponse.json(
@@ -71,7 +71,7 @@ export async function GET() {
       console.error("GitHub API HTTP error:", response.status);
 
       return NextResponse.json(
-        { error: "Unable to fetch GitHub contributions." },
+        { error: "Unable to fetch GitHub contributions.", upstreamStatus: response.status },
         { status: 502 }
       );
     }
