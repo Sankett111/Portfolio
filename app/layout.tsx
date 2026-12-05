@@ -15,7 +15,7 @@ const barlow = Barlow({
 });
 
 export const metadata: Metadata = {
-  title: "SN | Software Engineer",
+  title: "Sanket Nandurkar | software engineer",
   description: "A portfolio of projects, Engineering and Experience.",
 
 };
